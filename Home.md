@@ -1,5 +1,5 @@
 # Welcome to the Linux-Brightness-Control wiki!
-Cannot change brightness? or brightness control not working? Take a look at brightness-controller version 1.
+Cannot change brightness? or brightness control not working?<br>Take a look at brightness-controller version 1!<br>
 ![screenshot](https://github.com/hackerassociation/Linux-Brightness-Control/blob/master/at%2078.png)
 
 ## Prerequisites and Installation
