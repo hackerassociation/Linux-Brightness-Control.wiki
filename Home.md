@@ -2,7 +2,7 @@
  
 Cannot change brightness? or brightness control not working?<br >
 Please See simple steps below to fix your problem.
-
+![screenshot](https://github.com/hackerassociation/Linux-Brightness-Control/blob/master/at%2078.png)
 ## Prerequisites and Installation
 **1. Check if you are intel, if yes, perform below** [[7]](https://itsfoss.com/fix-brightness-ubuntu-1310/)
 * `ls /sys/class/backlight/`
